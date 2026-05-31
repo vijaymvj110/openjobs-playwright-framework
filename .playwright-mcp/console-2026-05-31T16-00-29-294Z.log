@@ -1,0 +1,20 @@
+[    2429ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://openjobs-pro.firebaseapp.com/__/firebase/init.json:0
+[    2564ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://openjobs-pro.firebaseapp.com/favicon.ico:0
+[    7972ms] [WARNING] react-i18next:: useTranslation: You will need to pass in an i18next instance by using initReactI18next {code: NO_I18NEXT_INSTANCE} @ https://work.openjobs.ai/_next/static/chunks/pages/_app-b75924b8355a2280.js:0
+[    8633ms] [WARNING] As of March 1st, 2025, google.maps.places.SearchBox is not available to new customers. At this time, google.maps.places.SearchBox is not scheduled to be discontinued and will continue to receive bug fixes for any major regressions. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details. @ https://maps.googleapis.com/maps-api-v3/api/js/65/2d/places.js:640
+[    9062ms] [LOG] test2 @ https://work.openjobs.ai/_next/static/chunks/pages/find-jobs-2ac0231166262ba0.js:0
+[   10263ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://jobseekerapi.openjobs.ai/jobs-filter?sortBy=LAST_UPDATED&page=0&size=12:0
+[   10292ms] [LOG] Region API error: TypeError: Failed to fetch
+    at y (https://work.openjobs.ai/_next/static/chunks/pages/_app-b75924b8355a2280.js:15:97792)
+    at https://work.openjobs.ai/_next/static/chunks/pages/_app-b75924b8355a2280.js:15:97603
+    at oq (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:86760)
+    at iy (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102256)
+    at ig (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102140)
+    at iy (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102293)
+    at ig (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102140)
+    at iy (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102236)
+    at ig (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102140)
+    at iy (https://work.openjobs.ai/_next/static/chunks/framework-d33e0fe36067854f.js:1:102236) @ https://work.openjobs.ai/_next/static/chunks/pages/_app-b75924b8355a2280.js:14
+[   10419ms] [WARNING] react-i18next:: useTranslation: You will need to pass in an i18next instance by using initReactI18next {code: NO_I18NEXT_INSTANCE} @ https://work.openjobs.ai/_next/static/chunks/pages/_app-b75924b8355a2280.js:0
+[   11291ms] [WARNING] As of March 1st, 2025, google.maps.places.SearchBox is not available to new customers. At this time, google.maps.places.SearchBox is not scheduled to be discontinued and will continue to receive bug fixes for any major regressions. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/legacy for additional details. @ https://maps.googleapis.com/maps-api-v3/api/js/65/2d/places.js:640
+[   12236ms] [LOG] test2 @ https://work.openjobs.ai/_next/static/chunks/pages/find-jobs-2ac0231166262ba0.js:0

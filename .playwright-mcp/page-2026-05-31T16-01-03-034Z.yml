@@ -1,0 +1,30 @@
+- generic [active] [ref=e1]:
+  - main [ref=e4]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - img "openjobs" [ref=e12] [cursor=pointer]
+        - heading "Sign in" [level=6] [ref=e13]
+        - paragraph [ref=e14]: No password needed - just your email
+        - generic [ref=e15]:
+          - generic [ref=e16] [cursor=pointer]: Candidate
+          - generic [ref=e17] [cursor=pointer]: Employer
+        - textbox "Email address" [ref=e20]
+        - button "Continue →" [disabled]
+        - generic [ref=e22]: Or continue with
+        - generic [ref=e23]:
+          - generic [ref=e24] [cursor=pointer]:
+            - img "Google Icon" [ref=e25]
+            - generic [ref=e26]: Google
+          - generic [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+            - generic [ref=e55]: Okta *
+        - generic [ref=e57]: "*Okta is for Contractors only"
+      - paragraph [ref=e58]:
+        - text: By continuing, you agree to openjobs
+        - link "Terms of Service" [ref=e59] [cursor=pointer]:
+          - /url: /terms-of-service
+        - text: and
+        - link "Privacy Policy" [ref=e60] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+  - alert [ref=e61]
